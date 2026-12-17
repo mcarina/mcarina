@@ -4,7 +4,7 @@
 
 - 🤔 Explorando novas tecnologias e desenvolvendo soluções de software.
 - 🎓 Formada em Analise e Desenvolvimento de Sistemas.
-- 💼 Trabalhando como desenvolvedora de software na Evereste, Seduc-Am.
+- 💼 Trabalhando como desenvolvedora de sistema na Evereste, Seduc-Am.
 - 🌱 Aprendendo mais sobre C Sharp.
 
 ## 🚀 Minhas Skills
